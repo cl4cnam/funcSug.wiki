@@ -1,5 +1,7 @@
 FuncSug Documentation
 =================
 
-* [Tutorials](Tutorials)
-* [Manual](Manual)
+* Tutorials
+	- [Hello World](Hello-World)
+* Manual
+	- How to...
