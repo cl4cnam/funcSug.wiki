@@ -43,7 +43,7 @@ You'll write your program into `helloWorld.fg`
 > <script src="https://cdn.jsdelivr.net/gh/cl4cnam/funcSug@b3f8fb8eafcc4dac5a72d87018c743db42437226/DOMloader.js"></script>
 > ```
 
-4. Make a new file in it and name it `helloWorld.fg`.
+4. Make a new file in the `helloWorldProgram` folder and name it `helloWorld.fg`.
 
 ## Write the program
 
@@ -65,9 +65,13 @@ py -m http.server 8000 --bind 127.0.0.1
 On Linux, type this:
 ```
 cd hereTypeThePathTohelloWorldProgramDirectory
-python -m http.server 8000 --bind 127.0.0.1
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
 2. Run the page
 
-Open a browser this url into a browser: `https://127.0.0.1:8000/helloWorld.html`
+Open a browser this url into a browser: `http://127.0.0.1:8000/helloWorld.html`
+![helloWorld](https://github.com/cl4cnam/funcSug/assets/40176886/ed7b82d0-8deb-4c2d-9ce5-69cbaa5d051a)
+
+> [!NOTE]
+> Don't worry! You'll be able to change the style of the message.
