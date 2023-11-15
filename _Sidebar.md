@@ -1,3 +1,4 @@
+* [Why FuncSug](Why-FuncSug)
 * Tutorials
 	- [Hello World](Hello-World)
 	- [Hello You](Hello-You)
