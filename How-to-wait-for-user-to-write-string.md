@@ -1,0 +1,6 @@
+Just code:
+```
+myVariable := awaitHumanText()
+```
+This displays a new empty box which the user can type in.<br>
+As soon as the user has type "enter" key, `awaitHumanText` returns what the user has typed.
