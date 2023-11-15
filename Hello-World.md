@@ -71,6 +71,9 @@ python3 -m http.server 8000 --bind 127.0.0.1
 2. Run the page
 
 Open a browser this url into a browser: `http://127.0.0.1:8000/helloWorld.html`
+
+You should get something like this:
+
 ![helloWorld](https://github.com/cl4cnam/funcSug/assets/40176886/ed7b82d0-8deb-4c2d-9ce5-69cbaa5d051a)
 
 > [!NOTE]
