@@ -1,0 +1,32 @@
+In the [Hello You](Hello-You) tutorial, we had a robot which asks for your name and then greets you. This robot had infinite patience.
+
+This time, we are going to code a robot that suddenly has an emergency. Five seconds after asking your name, he realizes he has to leave.
+
+## Prepare your environment
+
+Do as in [Hello World](Hello-World) tutorial except that you change the names: `helloYouEmerProgram`, `helloYouEmer.html`, `helloYouEmer.fg`.
+
+## Write the program
+
+Write these lines into `helloYouEmer.fg`:
+```
+displayNewMessage('What is your name?')
+parallel exitAfter 1 finished ||
+	var theName := awaitHumanText()
+	displayNewMessage('Hello, ' + theName + '!')
+||
+	waitSeconds(5)
+	displayNewMessage('Oops, I have an emergency! Bye!')
+```
+
+## Test the program
+
+Do as in [Hello World](Hello-World) tutorial (Don't forget to change 'helloWorld' into 'helloYouEmer').
+
+If you don't answer and wait 5 seconds, you should get something like this:
+
+![helloYouEmer](https://github.com/cl4cnam/funcSug/assets/40176886/d8e53f3f-1339-4591-8dd2-b2d24e924de9)
+
+If you answer within 5 seconds, you should get something like this:
+
+![helloYou](https://github.com/cl4cnam/funcSug/assets/40176886/39279e22-c2d6-4f14-b062-9da3a288de1d)
