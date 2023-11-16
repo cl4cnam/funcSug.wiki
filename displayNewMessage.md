@@ -10,7 +10,7 @@ displayNewMessage(message)
 ### Side effect
 - Create a new `<p>message</p>` HTML element inside the `<body>` element (at the end).
 	- This new element has two CSS classes: `display` and `other`
-	- If `lib.css` is loaded, the style is:
+	- If `lib.css` is loaded, you get this default style:
 		`border-color: #00c000;
 		background-color: #c0ffc0;
 		margin-left: 10px;
