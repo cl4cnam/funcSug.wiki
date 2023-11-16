@@ -18,6 +18,19 @@ parallel exitAfter 1 finished ||
 	waitSeconds(5)
 	displayNewMessage('Oops, I have an emergency! Bye!')
 ```
+### Explanation
+
+```
+parallel ||
+	block1
+||
+	block2
+```
+executes "block1" and "block2" in parallel (just logical parallelism).
+
+`exitAfter 1 finished` make the parallel group to exit as soon as any branch is finished (discontinuing the other branch).<br>
+So, if the user has not answered and 5 seconds have passed, the message 'Oops, I have an emergency! Bye!' is displayed and the first branch is discontinued.<br>
+If the user answers within five seconds, the message 'Hello...' is displayed and the second branch is discontinued.
 
 ## Test the program
 
