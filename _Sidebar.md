@@ -1,13 +1,18 @@
 * [Why FuncSug](Why-FuncSug)
 * Tutorials
-	- [Hello World](Hello-World)
-	- [Hello You](Hello-You)
+	1. [Hello World](Hello-World)
+	1. [Hello You](Hello-You)
 * How to...
 	- [display a message](How-to-display-a-message)
 	- [wait for user to write string](How-to-wait-for-user-to-write-string)
 * Reference
-	- <details><summary>display</summary>
+	<details><summary>await</summary>
 
+		- [[awaitHumanText]]
+	</details>
+	<details><summary>display</summary>
+
+		- [[displayNewElementIn]]
 		- [[displayNewMessage]]
 		- [[displayNewMessageIn]]
 	</details>
