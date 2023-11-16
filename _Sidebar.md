@@ -5,6 +5,7 @@
 * How to...
 	- [display a message](How-to-display-a-message)
 	- [wait for user to write string](How-to-wait-for-user-to-write-string)
+* [[Syntax]]
 * Reference
 	<details><summary>await</summary><ul>
 		<li> [[awaitHumanText]]
