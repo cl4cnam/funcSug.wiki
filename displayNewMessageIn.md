@@ -13,6 +13,7 @@ displayNewMessageIn(message, enclosingElement)
 ### Side effect
 - Create a new `<p>message</p>` HTML element inside the `enclosingElement` element (at the end).
 	- This new element has two CSS classes: `display` and `other`
+	- This new element is scrolled into the visible part of screen
 	- If `lib.css` is loaded, you get this default style:
 		`border-color: #00c000;
 		background-color: #c0ffc0;
