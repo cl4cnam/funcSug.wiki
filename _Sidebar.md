@@ -7,5 +7,7 @@
 	- [wait for user to write string](How-to-wait-for-user-to-write-string)
 * Reference
 	- <details><summary>display</summary>
+
 		- [[displayNewMessage]]
+		- [[displayNewMessageIn]]
 	</details>
