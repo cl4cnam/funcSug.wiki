@@ -6,13 +6,11 @@
 	- [display a message](How-to-display-a-message)
 	- [wait for user to write string](How-to-wait-for-user-to-write-string)
 * Reference
-	<details><summary>await</summary>
-
-		- [[awaitHumanText]]
-	</details>
-	<details><summary>display</summary>
-
-		- [[displayNewElementIn]]
-		- [[displayNewMessage]]
-		- [[displayNewMessageIn]]
-	</details>
+	<details><summary>await</summary><ul>
+		<li> [[awaitHumanText]]
+	</ul></details>
+	<details><summary>display</summary><ul>
+		<li> [[displayNewElementIn]]
+		<li> [[displayNewMessage]]
+		<li> [[displayNewMessageIn]]
+	</ul></details>
