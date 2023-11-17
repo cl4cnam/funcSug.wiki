@@ -1,8 +1,23 @@
 FuncSug Documentation
 =================
 
+* [Why FuncSug](Why-FuncSug)
 * Tutorials
-	- [Hello World](Hello-World)
-* Manual
-	- How to...
-		- [...display a message](How-to-display-a-message)
+	1. [[Hello World]]
+	1. [[Hello You]]
+	1. [[Hello You with emergency]]
+* How to...
+	- [display a message](How-to-display-a-message)
+	- [wait for user to write string](How-to-wait-for-user-to-write-string)
+* [[Syntax]]
+* Reference
+	<details><summary>await</summary><ul>
+		<li> [[awaitHumanText]]
+	</ul></details>
+	<details><summary>display</summary><ul>
+		<li> [[displayNewElementIn]]
+		<li> [[displayNewMessage]]
+		<li> [[displayNewMessageIn]]
+	</ul></details>
+
+Work in Progress
