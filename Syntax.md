@@ -5,12 +5,12 @@ FuncSug syntax is similar to that of Python, with a few differences:
 * Booleans are `true` and `false`
 * All indentations are made of one tab per indent
 * All block can be labeled with `@myLabel`
-	```
+	```gdscript
 	while true: @myLabel
 		...
 	```
 * New syntax for parallel branch:
-	```
+	```gdscript
 	parallel ||
 		...
 	||
