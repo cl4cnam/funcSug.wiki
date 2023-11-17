@@ -7,7 +7,7 @@ Do as in [Hello World](Hello-World) tutorial except that you change the names: `
 ## Write the program
 
 Write these lines into `helloYou.fg`:
-```javascript
+```gdscript
 displayNewMessage('What is your name?')
 var theName := awaitHumanText()
 displayNewMessage('Hello, ' + theName + '!')
