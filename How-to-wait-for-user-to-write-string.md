@@ -1,5 +1,5 @@
 Just code:
-```
+```gdscript
 myVariable := awaitHumanText()
 ```
 This displays a new empty box which the user can type in.<br>
