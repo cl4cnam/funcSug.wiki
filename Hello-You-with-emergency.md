@@ -9,7 +9,7 @@ Do as in [Hello World](Hello-World) tutorial except that you change the names: `
 ## Write the program
 
 Write these lines into `helloYouEmer.fg`:
-```
+```gdscript
 displayNewMessage('What is your name?')
 parallel exitAfter 1 finished ||
 	var theName := awaitHumanText()
@@ -20,7 +20,7 @@ parallel exitAfter 1 finished ||
 ```
 ### Explanation
 
-```
+```gdscript
 parallel ||
 	block1
 ||
