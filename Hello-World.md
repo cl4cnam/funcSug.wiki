@@ -8,7 +8,7 @@ Here, you'll learn how to make a simple "Hello, World!" program.
 
 1. Copy and paste these lines into it:
 
-```
+```html
 <!DOCTYPE html>
 <html>
 	<head>
@@ -34,7 +34,7 @@ You'll write your program into `helloWorld.fg`
 
 > [!NOTE]
 > You'll have to include at least all the lines in the body (except the one with `helloWorld.fg`) into all your FuncSug programs, that is:
-> ```
+> ```html
 > <script src="https://cdn.jsdelivr.net/gh/cl4cnam/funcSug@b3f8fb8eafcc4dac5a72d87018c743db42437226/libStd.fg" type="application/funcsug"></script>
 > <script src="https://cdn.jsdelivr.net/gh/cl4cnam/funcSug@b3f8fb8eafcc4dac5a72d87018c743db42437226/libDOM.fg" type="application/funcsug"></script>
 > <script src="https://cdn.jsdelivr.net/gh/cl4cnam/funcSug@b3f8fb8eafcc4dac5a72d87018c743db42437226/parser.js"></script>
@@ -48,7 +48,7 @@ You'll write your program into `helloWorld.fg`
 ## Write the program
 
 Write this line into `helloWorld.fg`:
-```
+```python
 displayNewMessage('Hello, World!')
 ```
 
@@ -57,13 +57,13 @@ displayNewMessage('Hello, World!')
 1. Run the server
 
 On Windows, open a "command line" and type this:
-```
+```command
 cd hereTypeThePathTohelloWorldProgramDirectory
 py -m http.server 8000 --bind 127.0.0.1
 ```
 
 On Linux, type this:
-```
+```bash
 cd hereTypeThePathTohelloWorldProgramDirectory
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
