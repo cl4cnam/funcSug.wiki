@@ -4,7 +4,7 @@ Indeed, when we code `addEventListener` on several HTML elements, we give them a
 In FuncSug, this parallelism is made explicit so that it can be handled more easily.
 
 For example, if I code:
-```
+```javascript
 myFirstElement.addEventListener('click', myFunction1)
 mySecondElement.addEventListener('click', myFunction2)
 restOfProgram()
@@ -12,7 +12,7 @@ restOfProgram()
 
 After execution of these two lines, I get two **simultaneous** ability to react.
 It would be more explicit if we could write:
-```
+```gdscript
 parallel:
 	restOfProgram()
 	while true:
