@@ -1,5 +1,5 @@
 ### Syntax
-```
+```gdscript
 displayNewMessageIn(message, enclosingElement)
 ```
 ### Parameters
