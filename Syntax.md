@@ -17,18 +17,18 @@ FuncSug syntax is similar to that of Python, with a few differences:
 		...
 	```
 * You can include JavaScript snippet with 'js' block:
-	```ruby
+	```gdscript
 	js (var1,...,varN):
-		JavaScript instruction
+		JavaScript_instruction
 		...
-		JavaScript instruction
+		JavaScript_instruction
 	```
 	`var1,...,varN` are variables that you want to transfer from FuncSug to JavaScript<br>
 	or
-	```ruby
+	```gdscript
 	myVariable := js (var1,...,varN):
-		JavaScript instruction
+		JavaScript_instruction
 		...
-		JavaScript instruction
+		JavaScript_instruction
 		return JavaScript_expression
 	```
