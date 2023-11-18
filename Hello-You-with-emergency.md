@@ -1,4 +1,4 @@
-In the [Hello You](Hello-You) tutorial, we had a robot which asks for your name and then greets you. This robot had infinite patience.
+In the [Hello You](Hello-You) tutorial, we had a robot which asks for your name and then greets you. This robot had plenty of time.
 
 This time, we are going to code a robot that suddenly has an emergency. Five seconds after asking your name, he realizes he has to leave.
 
