@@ -23,4 +23,12 @@ FuncSug syntax is similar to that of Python, with a few differences:
 		...
 		JavaScript instruction
 	```
-	`var1,...,varN` are variables that you want to transfer from FuncSug to JavaScript
+	`var1,...,varN` are variables that you want to transfer from FuncSug to JavaScript<br>
+	or
+	```ruby
+	myVariable := js (var1,...,varN):
+		JavaScript instruction
+		...
+		JavaScript instruction
+		return JavaScript_expression
+	```
