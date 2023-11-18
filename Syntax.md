@@ -16,3 +16,11 @@ FuncSug syntax is similar to that of Python, with a few differences:
 	||
 		...
 	```
+* You can include JavaScript snippet with 'js' block:
+	```ruby
+	js (var1,...,varN):
+		JavaScript instruction
+		...
+		JavaScript instruction
+	```
+	`var1,...,varN` are variables that you want to transfer from FuncSug to JavaScript
