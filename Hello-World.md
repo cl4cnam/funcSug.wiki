@@ -78,3 +78,5 @@ You should get something like this:
 
 > [!NOTE]
 > Don't worry! You'll be able to change the style of the message.
+
+[:next_track_button: Next tutorial](Hello-You)
