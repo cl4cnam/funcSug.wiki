@@ -8,7 +8,7 @@ Copy the files `ducks.mp3`, `birds.mp3`, `barking.mp3` into the directory `playS
 ## Write the program
 
 Write these lines into `playSounds.fg`:
-```
+```gdscript
 parallel ||
 	playSoundFile('ducks.mp3')
 ||
@@ -21,7 +21,24 @@ displayNewMessage('The End')
 
 ### Explanation
 
-This block (that I called '`parallel` construct'):
+The program is made up of two parts:
+```gdscript
+parallel ||
+	playSoundFile('ducks.mp3')
+||
+	playSoundFile('birds.mp3')
+||
+	playSoundFile('barking.mp3')
+```
+and
+```gdscript
+displayNewMessage('The End')
+```
+
+> [!NOTE]
+> The second part is executed only when the first part is finished.
+
+The first part is a block (that I called '**`parallel` construct**'):
 ```gdscript
 parallel ||
 	block1
@@ -30,7 +47,10 @@ parallel ||
 ||
 	block3
 ```
-executes "block1", "block2" and "block3" in parallel (just logical parallelism). Beware that it finished only when all the three blocks are finished.
+executes "block1", "block2" and "block3" in **parallel** (just logical parallelism).
+
+> [!NOTE]
+> Beware that the '**`parallel` construct**' finished only when *all* the three blocks are finished.
 
 So when you load `playSounds.html`, here is the timeline:
 
@@ -38,7 +58,7 @@ So when you load `playSounds.html`, here is the timeline:
 
 #### Variant #1
 If you change a little the program (add `exitAfter 2 finished` just after the `parallel` word):
-```
+```gdscript
 parallel exitAfter 2 finished ||
 	playSoundFile('ducks.mp3')
 ||
@@ -56,7 +76,7 @@ So that the 'The End' message is displayed. Here is the timeline:
 
 #### Variant #2
 If you change again a little the program (put `exitWith branch 3` just after the `parallel` word):
-```
+```gdscript
 parallel exitWith branch 3 ||
 	playSoundFile('ducks.mp3')
 ||
