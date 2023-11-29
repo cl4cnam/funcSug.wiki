@@ -49,7 +49,25 @@ parallel exitAfter 2 finished ||
 displayNewMessage('The End')
 ```
 when the two blocks that finished first (`playSoundFile('barking.mp3')` and `playSoundFile('ducks.mp3')`) are finished,<br>
-all the remaining blocks are discontinued and the `parallel` construct finish.<br>
+all the remaining blocks (in this case, just `playSoundFile('birds.mp3')`) are discontinued and the `parallel` construct finishes.<br>
 So that the 'The End' message is displayed. Here is the timeline:
 
 ![timeline3](https://github.com/cl4cnam/funcSug/assets/40176886/b2beffe7-4097-4306-b3bb-edcc2879d4ea)
+
+#### Variant #2
+If you change again a little the program (put `exitWith branch 3` just after the `parallel` word):
+```
+parallel exitWith branch 3 ||
+	playSoundFile('ducks.mp3')
+||
+	playSoundFile('birds.mp3')
+||
+	playSoundFile('barking.mp3')
+
+displayNewMessage('The End')
+```
+when the third (in order of writing) block (`playSoundFile('barking.mp3')`) is finished,<br>
+all the remaining blocks (in this case, `playSoundFile('ducks.mp3')` and `playSoundFile('birds.mp3')`) are discontinued and the `parallel` construct finishes.<br>
+So that the 'The End' message is displayed. Here is the timeline:
+
+![timeline4](https://github.com/cl4cnam/funcSug/assets/40176886/249cf35a-30f9-4146-93d2-cea7db5c0741)
