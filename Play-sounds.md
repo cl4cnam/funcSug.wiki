@@ -36,7 +36,7 @@ displayNewMessage('The End')
 ```
 
 > [!NOTE]
-> The second part is executed only when the first part is finished.
+> The second part is executed only when the first part is finished (as usual).
 
 The first part is a block (that I called '**`parallel` construct**'):
 ```gdscript
