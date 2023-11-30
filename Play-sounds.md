@@ -3,7 +3,7 @@ In this tutorial, we are going to play sounds, multiple sounds in the same time.
 ## Prepare your environment
 
 Do as in [Hello World](Hello-World) tutorial except that you change the names: `playSounds`, `playSounds.html`, `playSounds.fg`.
-Copy the files `ducks.mp3`, `birds.mp3`, `barking.mp3` into the directory `playSounds`.
+Copy the files [ducks.mp3](https://github.com/cl4cnam/funcSug/raw/main/docs/tuto/playSounds/ducks.mp3), [birds.mp3](https://github.com/cl4cnam/funcSug/raw/main/docs/tuto/playSounds/birds.mp3), [barking.mp3](https://github.com/cl4cnam/funcSug/raw/main/docs/tuto/playSounds/barking.mp3) into the directory `playSounds`.
 
 ## Write the program
 
