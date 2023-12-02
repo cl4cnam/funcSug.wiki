@@ -6,6 +6,7 @@ FuncSug Documentation
 	1. [[Hello World]]
 	1. [[Hello You]]
 	1. [[Play sounds]]
+	1. [[Play waits]]
 	1. [[Hello You with emergency]]
 * How to...
 	- [display a message](How-to-display-a-message)
