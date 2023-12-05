@@ -14,6 +14,9 @@ FuncSug Documentation
 	- [wait for user to write string](How-to-wait-for-user-to-write-string)
 * [[Syntax]]
 * Reference
+	<details><summary>technical stuff</summary><ul>
+		<li> [[types]]
+	</ul></details>
 	<details><summary>await</summary><ul>
 		<li> [[awaitHumanText]]
 	</ul></details>
