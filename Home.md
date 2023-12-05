@@ -10,7 +10,7 @@ FuncSug Documentation
 	1. [[Hello You with emergency]]
 * How to...
 	- [display a message](How-to-display-a-message)
-	- [do parallel tasks](do-parallel-task)
+	- [do parallel tasks](do-parallel-tasks)
 	- [wait for user to write string](How-to-wait-for-user-to-write-string)
 * [[Syntax]]
 * Reference
