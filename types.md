@@ -4,7 +4,7 @@ Types of FuncSug are just types of JavaScript.
 
 How to create value of a specific type?
 ------------------------
-You can create number, boolean and string in FuncSug directly with the almost same syntax as in JavaScript. The other types can be obtained by `js` constructs.
+You can create number, boolean and string in FuncSug directly with almost the same syntax as in JavaScript. The other types can be obtained by `js` constructs.
 
 Multi-values
 ------------
