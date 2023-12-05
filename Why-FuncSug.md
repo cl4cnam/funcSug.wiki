@@ -25,6 +25,8 @@ parallel:
 
 This is what is done in FuncSug.
 
+This example doesn't look like a big improvement. But, in many cases, this style can bring a big simplification, see [this comparison](https://github.com/cl4cnam/funcSug#compare).
+
 In FuncSug, this style is extended with variant of `parallel`:
 `parallel exitAfter ... finished`, `parallel(select ...)` and `parallel(for ... in ...)`.
 In addition, you can interrupt, pause, resume or restart a parallel branch.
