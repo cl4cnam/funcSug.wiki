@@ -36,10 +36,12 @@ If the user answers within five seconds, the message 'Hello...' is displayed and
 
 Do as in [Hello World](Hello-World) tutorial (Don't forget to change 'helloWorld' into 'helloYouEmer').
 
-If you don't answer and wait 5 seconds, you should get something like this:
+#### If you don't answer and wait 5 seconds,
+> you should get something like this:
+>
+> ![helloYouEmer](https://github.com/cl4cnam/funcSug/assets/40176886/d8e53f3f-1339-4591-8dd2-b2d24e924de9)
 
-![helloYouEmer](https://github.com/cl4cnam/funcSug/assets/40176886/d8e53f3f-1339-4591-8dd2-b2d24e924de9)
-
-If you answer within 5 seconds, you should get something like this:
-
-![helloYou](https://github.com/cl4cnam/funcSug/assets/40176886/39279e22-c2d6-4f14-b062-9da3a288de1d)
+#### If you answer within 5 seconds,
+> you should get something like this:
+>
+> ![helloYou](https://github.com/cl4cnam/funcSug/assets/40176886/39279e22-c2d6-4f14-b062-9da3a288de1d)
