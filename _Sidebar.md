@@ -12,7 +12,8 @@
 * [[Syntax]]
 * Reference
 	<details><summary>technical stuff</summary><ul>
-		<li> [[types]]
+		<li> [[Types]]
+		<li> [[Variables]]
 	</ul></details>
 	<details><summary>await</summary><ul>
 		<li> [[awaitHumanText]]
