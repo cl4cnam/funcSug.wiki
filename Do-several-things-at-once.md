@@ -40,6 +40,9 @@ In this part, all the sounds are played at once. They start at the same time. Th
 > [!WARNING]
 > The sounds don't finished at the same time. The '*parallel construct*' finishes only when **all** the sounds are finished :open_mouth:.
 
+> [!TIP]
+> Don't worry! You'll see later how to interrupt before all the sounds are finished.
+
 #### Second part
 ```gdscript
 displayNewMessage('The End')
