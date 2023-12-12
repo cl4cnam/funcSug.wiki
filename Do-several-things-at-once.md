@@ -23,6 +23,8 @@ displayNewMessage('The End')
 
 The program is made up of two parts:
 
+![TwoParts](https://github.com/cl4cnam/funcSug/assets/40176886/24cc062b-ccbc-4e3c-9e83-f55a924a7f07)
+
 #### First part
 ```gdscript
 parallel ||
