@@ -55,7 +55,16 @@ So when you load `severalAtOnce.html`, here is the timeline:
 
 ![timeline2C](https://github.com/cl4cnam/funcSug/assets/40176886/82ae1cd0-e650-421e-925c-ac6adcffbebc)
 
-### To sum up
+### A little further experiment
+
+The birds sound lasts 55 seconds. If you replace `playSoundFile('birds.mp3')` by `waitSeconds(55)`, you obtain the same logic: waiting 55 seconds is like playing a silent sound that lasts 55 seconds.
+
+Then, here is the timeline:
+
+![timeline2C_b](https://github.com/cl4cnam/funcSug/assets/40176886/5a6695bd-9de1-4d37-b6ba-033481c714be)
+
+To sum up
+----------
 
 A "*parallel construct*" has the form:
 ```gdscript
