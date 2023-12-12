@@ -38,7 +38,7 @@ parallel ||
 In this part, all the sounds are played at once. They start at the same time. This first part is called a '**parallel construct**'.
 
 > [!WARNING]
-> The sounds don't finished at the same time. The '*parallel construct*' finishes only when **all** the sounds are finished.
+> The sounds don't finished at the same time. The '*parallel construct*' finishes only when **all** the sounds are finished :open_mouth:.
 
 #### Second part
 ```gdscript
@@ -65,8 +65,8 @@ parallel ||
 ```
 > [!IMPORTANT]
 > It executes "block1", "block2" and "block3" in **parallel** (just logical parallelism). That is:
-> - "block1", "block2" and "block3" are started in the same time;
-> - "block1", "block2" and "block3" are executed in the same time;
-> - but "block1", "block2" and "block3" aren't finished in the same time;
-> - the "*parallel construct*" finished *only* when **all** the blocks are finished.
+> - :+1: "block1", "block2" and "block3" are started in the same time;
+> - :+1: "block1", "block2" and "block3" are executed in the same time;
+> - :warning: but "block1", "block2" and "block3" aren't finished in the same time;
+> - :open_mouth::warning: the "*parallel construct*" finishes *only* when **all** the blocks are finished.
 
