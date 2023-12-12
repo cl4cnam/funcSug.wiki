@@ -21,4 +21,4 @@ You should get something like this:
 
 ![helloYou](https://github.com/cl4cnam/funcSug/assets/40176886/39279e22-c2d6-4f14-b062-9da3a288de1d)
 
-[:previous_track_button: Previous tutorial](https://github.com/cl4cnam/funcSug/wiki/Hello-World)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[⏭️ Next tutorial](https://github.com/cl4cnam/funcSug/wiki/Play-sounds)
+[:previous_track_button: Previous tutorial](Hello-World)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[⏭️ Next tutorial](Do-several-things-at-once)
