@@ -25,7 +25,7 @@ The program is made up of two parts:
 
 ![TwoParts](https://github.com/cl4cnam/funcSug/assets/40176886/24cc062b-ccbc-4e3c-9e83-f55a924a7f07)
 
-#### First part
+#### The first part
 ```gdscript
 parallel ||
 	playSoundFile('ducks.mp3')
@@ -43,7 +43,7 @@ In this part, all the sounds are played at once. They start at the same time. Th
 > [!TIP]
 > Don't worry! You'll see later how to interrupt before all the sounds are finished.
 
-#### Second part
+#### The second part
 ```gdscript
 displayNewMessage('The End')
 ```
@@ -51,6 +51,7 @@ displayNewMessage('The End')
 > [!NOTE]
 > The second part is executed only when the first part is finished (as usual) and, remember, the first part is finished when **all** the sounds are finished. So, the 'The End' message is only displayed when **all** the sounds are finished.
 
+#### The whole
 So when you load `severalAtOnce.html`, here is the timeline:
 
 ![timeline2C](https://github.com/cl4cnam/funcSug/assets/40176886/82ae1cd0-e650-421e-925c-ac6adcffbebc)
