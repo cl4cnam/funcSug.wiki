@@ -35,10 +35,36 @@ parallel ||
 
 In this part, all the sounds are played at once. They start at the same time. This first part is called a '**parallel construct**'.
 
+> [!WARNING]
+> The sounds don't finished at the same time. The '*parallel construct*' finishes only when **all** the sounds are finished.
+
 #### Second part
 ```gdscript
 displayNewMessage('The End')
 ```
 
 > [!NOTE]
-> The second part is executed only when the first part is finished (as usual).
+> The second part is executed only when the first part is finished (as usual) and, remember, the first part is finished when **all** the sounds are finished. So, the 'The End' message is only displayed when **all** the sounds are finished.
+
+So when you load `severalAtOnce.html`, here is the timeline:
+
+![timeline2C](https://github.com/cl4cnam/funcSug/assets/40176886/82ae1cd0-e650-421e-925c-ac6adcffbebc)
+
+### To sum up
+
+A "*parallel construct*" has the form:
+```gdscript
+parallel ||
+	block1
+||
+	block2
+||
+	block3
+```
+> [!IMPORTANT]
+> It executes "block1", "block2" and "block3" in **parallel** (just logical parallelism). That is:
+> - "block1", "block2" and "block3" are started in the same time;
+> - "block1", "block2" and "block3" are executed in the same time;
+> - but "block1", "block2" and "block3" aren't finished in the same time;
+> - the "*parallel construct*" finished *only* when **all** the blocks are finished.
+
