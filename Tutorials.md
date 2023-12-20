@@ -6,3 +6,6 @@ Tutorials
 1. [[Play sounds]]
 1. [[Play waits]]
 1. [[Hello You with emergency]]
+
+There is also French tutorials:<br>
+Les [tutoriels en français](https://funcsug.prefasite.fr/fr/tuto) NE sont PAS qu'une traduction : ils sont nettement plus developpés.
