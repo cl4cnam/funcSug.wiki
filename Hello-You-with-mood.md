@@ -13,3 +13,24 @@ parallel exitAfter 1 finished ||
 	playSoundFile('ducks.mp3')
 ```
 Try it! Do you spot the problem? Otherwise, respond before 5 seconds and listen! You hear bird sounds and also duck sounds.
+
+Here is the timeline:
+
+![timeline2D](https://github.com/cl4cnam/funcSug/assets/40176886/be40c010-38e4-4f84-8e51-9865df941714)
+
+What we need is eliminating the other branch when `var theName := awaitHumanText()` is finished!
+So, we need to cut the branch in half!
+
+Fortunately, a syntax for that exists, try:
+```gdscript
+displayNewMessage('What is your name?')
+parallel(select 1) ||
+||===
+	var theName := awaitHumanText()
+...---
+	playSoundFile('birds.mp3')
+||===
+	waitSeconds(5)
+...---
+	playSoundFile('ducks.mp3')
+```
