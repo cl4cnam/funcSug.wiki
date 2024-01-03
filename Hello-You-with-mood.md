@@ -12,3 +12,4 @@ parallel exitAfter 1 finished ||
 	waitSeconds(5)
 	playSoundFile('ducks.mp3')
 ```
+Try it! Do you spot the problem?
