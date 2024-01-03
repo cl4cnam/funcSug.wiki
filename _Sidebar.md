@@ -7,6 +7,7 @@
 	1. [[Play sounds]]
 	1. [[Play waits]]
 	1. [[Hello You with emergency]]
+	1. [[Hello You with mood]]
 * How to...
 	- [display a message](How-to-display-a-message)
 	- [do parallel tasks](do-parallel-tasks)
