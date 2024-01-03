@@ -7,7 +7,7 @@ Copy the files [ducks.mp3](https://github.com/cl4cnam/funcSug/raw/main/docs/tuto
 
 ## Write the program
 
-Write these lines into `playSounds.fg`:
+Write these (same as in the previous tutorial) lines into `playSounds.fg`:
 ```gdscript
 parallel ||
 	playSoundFile('ducks.mp3')
@@ -21,33 +21,9 @@ displayNewMessage('The End')
 
 ### Explanation
 
-The program is made up of two parts:
-```gdscript
-parallel ||
-	playSoundFile('ducks.mp3')
-||
-	playSoundFile('birds.mp3')
-||
-	playSoundFile('barking.mp3')
-```
-and
-```gdscript
-displayNewMessage('The End')
-```
+The program is made up of two parts: The second part is executed only when the first part is finished (as usual).
 
-> [!NOTE]
-> The second part is executed only when the first part is finished (as usual).
-
-The first part is a block (that I called '**`parallel` construct**'):
-```gdscript
-parallel ||
-	block1
-||
-	block2
-||
-	block3
-```
-executes "block1", "block2" and "block3" in **parallel** (just logical parallelism).
+The first part is a **`parallel` construct** which executes "block1", "block2" and "block3" in **parallel** (just logical parallelism).
 
 > [!NOTE]
 > Beware that the '**`parallel` construct**' finished only when *all* the three blocks are finished.
@@ -55,6 +31,9 @@ executes "block1", "block2" and "block3" in **parallel** (just logical paralleli
 So when you load `playSounds.html`, here is the timeline:
 
 ![timeline2](https://github.com/cl4cnam/funcSug/assets/40176886/7d2e9473-f553-431a-b403-b43a3057d9f6)
+
+> [!IMPORTANT]
+> From here, a new possibility is introduced: abruptly interrupting some parallel branches.
 
 #### Variant #1
 If you change a little the program (add `exitAfter 2 finished` just after the `parallel` word):
