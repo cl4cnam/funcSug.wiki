@@ -46,3 +46,38 @@ Each parallel branch is introduced by `||===`. The point at which the branch is 
 > [!TIP]
 > You can extend the `||===` syntax and `...---` by typing more `=` sign / `-` sign.
 > This enables you to highlight the first part of the branch.
+
+The general syntax is:
+```gdscript
+parallel(select M) ||
+||===
+	branch1_part1
+...---
+	branch1_part2
+||===
+	[...]
+||===
+	branchN_part1
+...---
+	branchN_part2
+```
+which means:
+- When a branch reach the end of its first part, this branch is considered *selected*
+- When M branches are selected, all the other branches are discontinued
+- The parallel construct is finished when all the selected branches are finished.
+
+> [!TIP]
+> - You'll often use:
+> ```gdscript
+> parallel(select 1) ||
+> ||===
+> 	waitingInstruction1
+> ...---
+> 	branch1_rest
+> ||===
+> 	[...]
+> ||===
+> 	waitingInstructionN
+> ...---
+> 	branchN_rest
+> ```
