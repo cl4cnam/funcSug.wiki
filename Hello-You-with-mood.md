@@ -18,6 +18,10 @@ Here is the timeline:
 
 ![timeline2D](https://github.com/cl4cnam/funcSug/assets/40176886/be40c010-38e4-4f84-8e51-9865df941714)
 
+At a certain point, the bird sounds are discontinued because the second branch is finished.
+
+## Remedy
+
 What we need is eliminating the other branch when `var theName := awaitHumanText()` is finished!
 So, we need to cut the branch in half!
 
@@ -34,3 +38,7 @@ parallel(select 1) ||
 ...---
 	playSoundFile('ducks.mp3')
 ```
+
+#### Explanation
+
+Each parallel branch is introduced by `||===`. The point at which the branch is cut in half is materialized by `...---`
