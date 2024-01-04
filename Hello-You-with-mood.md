@@ -42,3 +42,7 @@ parallel(select 1) ||
 #### Explanation
 
 Each parallel branch is introduced by `||===`. The point at which the branch is cut in half is materialized by `...---`
+
+> [!TIP]
+> You can extend the `||===` syntax and `...---` by typing more `=` sign / `-` sign.
+> This enables you to highlight the first part of the branch.
