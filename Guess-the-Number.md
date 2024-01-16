@@ -25,6 +25,6 @@ while triedNumber != numberToGuess:
 ```
 
 > [!NOTE]
-> This is programmed like a console application! :+1:
+> This is programmed like when you first learned programming! :+1:
 
 [:previous_track_button: Previous tutorial](Hello-You)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[⏭️ Next tutorial](Do-several-things-at-once)
