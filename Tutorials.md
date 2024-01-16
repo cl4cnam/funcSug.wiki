@@ -1,5 +1,7 @@
 Tutorials
 ============
+You'll be able to discover the advantages of FuncSug from the third tutorial onward.
+
 1. [[Hello World]]
 1. [[Hello You]]
 1. [[Do several things at once]]
