@@ -1,0 +1,50 @@
+In FuncSug, you don't work with values but with multi-values! What is that?
+
+I'm going to explain that to you. All expressions results in possibly multiple values or, more technically, in a multi-value. Ditto for variables: They can hold multiple values or, more technically, in a multi-value.
+
+Enough with theory! Place to practice!
+
+Zero value
+--------
+I declare a variable:
+```gdscript
+var myVariable
+```
+At the moment just after the declaration, the variable `myVariable` doesn't contain any value! Yes, **no value**, NOT a null value, NOT an undefined value as in classical languages!
+
+One value
+----------
+Now, if I run:
+```gdscript
+myVariable := 34
+```
+Then, the variable contains exactly one value: 34.
+
+More than one value
+------------------
+For getting more than one value, I have to demand for multiple values! :yum: Here is the syntax: `par(45, 23, 56)`. Yes, I demand for several values in parallel!
+
+If I run:
+```gdscript
+myVariable := par(45, 23, 56)
+```
+Now, `myVariable` contains three values or, more technically, a multi-value `par(45, 23, 56)`.
+
+Any number of value
+-------------------
+
+Here are the syntaxes:
+- 0 value: `| |` or an uninitialized variable
+- 1 value: `34` or `|34|` (Yes, it's exactly the same!)
+- 2 or more values: `par(45, 23, 56)` or `|45, 23, 56|`
+
+> [!IMPORTANT]
+> I name *multi-value* what can be a whole content of a variable. That might be a N-value *multi-value* (N is 0, 1, 2 or more)
+
+> [!TIP]
+> You can exercise with [this console](https://cl4cnam.github.io/FuncSugREPL/replPy.html)
+
+Operations with multi-values
+----------------------------
+With most operations, the operation is done with all possible combinations. For example, `|100, 200| + |3, 4|` gives `|103, 104, 203, 204|`.
+But there are exceptions: `par(|100, 200|, |3, 4|)` gives `|100, 200, 3, 4|` (It's just concatenation) and `seq(|100, 200|, |3, 4|)` gives `|3, 4|` (It's just the last argument).
