@@ -34,17 +34,20 @@ Any number of value
 -------------------
 
 Here are the syntaxes:
-- 0 value: `| |` or an uninitialized variable
-- 1 value: `34` or `|34|` (Yes, it's exactly the same!)
+- 0 value: `par()` or `| |` or an uninitialized variable
+- 1 value: `par(34)` or `34` or `|34|` (Yes, it's exactly the same!)
 - 2 or more values: `par(45, 23, 56)` or `|45, 23, 56|`
 
 > [!IMPORTANT]
-> I name *multi-value* what can be a whole content of a variable. That might be a N-value *multi-value* (N is 0, 1, 2 or more)
+> I name *multi-value* what can be a whole content of a variable. That might be a N-value *multi-value* (N is 0, 1, 2 or more).
 
 > [!TIP]
-> You can exercise with [this console](https://cl4cnam.github.io/FuncSugREPL/replPy.html)
+> You can exercise with [this console](https://cl4cnam.github.io/FuncSugREPL/replPy.html).
 
 Operations with multi-values
 ----------------------------
 With most operations, the operation is done with all possible combinations. For example, `|100, 200| + |3, 4|` gives `|103, 104, 203, 204|`.
 But there are exceptions: `par(|100, 200|, |3, 4|)` gives `|100, 200, 3, 4|` (It's just concatenation) and `seq(|100, 200|, |3, 4|)` gives `|3, 4|` (It's just the last argument).
+
+> [!CAUTION]
+> Operations with `| |` can be very misleading! `|3, 4| + | |` gives `| |` (Note that it's really all the possible combinations).
