@@ -1,6 +1,6 @@
 In FuncSug, you don't work with values but with multi-values! What is that?
 
-I'm going to explain that to you. All expressions results in possibly multiple values or, more technically, in a multi-value. Ditto for variables: They can hold multiple values or, more technically, in a multi-value.
+I'm going to explain that to you. All expressions results in possibly multiple values or, more technically, in a multi-value. Ditto for variables: They can hold multiple values or, more technically, a multi-value.
 
 Enough with theory! Place to practice!
 
