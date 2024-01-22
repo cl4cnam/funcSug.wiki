@@ -1,6 +1,7 @@
 Tutorials
 ============
-You'll be able to discover the advantages of FuncSug from the fourth tutorial onward.
+> [!IMPORTANT]
+> You'll be able to discover the advantages of FuncSug from the fourth tutorial onward.
 
 1. [[Hello World]]
 1. [[Hello You]]
@@ -13,5 +14,6 @@ You'll be able to discover the advantages of FuncSug from the fourth tutorial on
 1. [Understand multi-values](Understand-multi%E2%80%90values)
 1. [[Make a Quiz]]
 
-There is also French tutorials:<br>
-Les [tutoriels en français](https://funcsug.prefasite.fr/fr/tuto) NE sont PAS qu'une traduction : ils sont nettement plus developpés.
+> [!TIP]
+> There is also French tutorials:<br>
+> Les [tutoriels en français](https://funcsug.prefasite.fr/fr/tuto) NE sont PAS qu'une traduction : ils sont nettement plus developpés.
