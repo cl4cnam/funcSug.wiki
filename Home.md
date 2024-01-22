@@ -11,6 +11,8 @@ FuncSug Documentation
 	1. [[Play waits]]
 	1. [[Hello You with emergency]]
 	1. [[Hello You with mood]]
+	1. [Understand multi-values](Understand-multi%E2%80%90values)
+	1. [[Make a Quiz]]
 * How to...
 	- [display a message](How-to-display-a-message)
 	- [do parallel tasks](do-parallel-tasks)
