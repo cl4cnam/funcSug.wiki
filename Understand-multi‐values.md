@@ -1,6 +1,8 @@
 In FuncSug, you don't work with values but with multi-values! What is that?
 
-I'm going to explain that to you. All expressions results in possibly multiple values. The set of these value(s) is named a *multi-value*. Ditto for variables: They can hold multiple values or, more technically, a *multi-value*.
+I'm going to explain that to you.<br>
+Each expression results in possibly multiple values. The set of these value(s) is named a *multi-value*.<br>
+Ditto for variables: They can hold multiple values. The set of these value(s) is the *multi-value* of the variable.
 
 Enough with theory! Place to practice!
 
@@ -10,7 +12,7 @@ I declare a variable:
 ```gdscript
 var myVariable
 ```
-At the moment just after the declaration, the variable `myVariable` doesn't contain any value! Yes, **no value**, NOT a null value, NOT an undefined value as in classical languages!
+At the moment just after the declaration, the variable `myVariable` doesn't contain any value! Yes, **no value**, NOT a null value, NOT an undefined value as in classical languages! The set of values of the variable is empty.
 
 One value
 ----------
