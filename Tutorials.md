@@ -10,6 +10,8 @@ You'll be able to discover the advantages of FuncSug from the fourth tutorial on
 1. [[Play waits]]
 1. [[Hello You with emergency]]
 1. [[Hello You with mood]]
+1. [Understand multi-values](Understand-multi%E2%80%90values)
+1. [[Make a Quiz]]
 
 There is also French tutorials:<br>
 Les [tutoriels en français](https://funcsug.prefasite.fr/fr/tuto) NE sont PAS qu'une traduction : ils sont nettement plus developpés.
