@@ -9,7 +9,7 @@ Tutorials
 1. [[Do several things at once]]
 1. [[Play sounds]]
 1. [[Play waits]]
-1. [[Hello You with emergency]]
+1. [[Hello You less indiscreet]]
 1. [[Hello You with mood]]
 1. [Understand multi-values](Understand-multi%E2%80%90values)
 1. [[Make a Quiz]]
