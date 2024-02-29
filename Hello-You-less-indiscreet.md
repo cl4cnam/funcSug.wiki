@@ -1,6 +1,6 @@
-In the [Hello You](Hello-You) tutorial, we had a robot which asks for your name and then greets you. This robot had plenty of time.
+In the [Hello You](Hello-You) tutorial, we had a robot which asks for your name and then greets you.
 
-This time, we are going to code a robot that suddenly has an emergency. Five seconds after asking your name, he realizes he has to leave.
+This time, five seconds after asking your name, if you haven't answered, it starts to think that it was too indiscreet.
 
 ## Prepare your environment
 
@@ -16,7 +16,7 @@ parallel exitAfter 1 finished ||
 	displayNewMessage('Hello, ' + theName + '!')
 ||
 	waitSeconds(5)
-	displayNewMessage('Oops, I have an emergency! Bye!')
+	displayNewMessage("Oops, Maybe, I'm being too indiscreet!")
 ```
 ### Explanation
 
@@ -39,7 +39,7 @@ Do as in [Hello World](Hello-World) tutorial (Don't forget to change 'helloWorld
 #### If you don't answer and wait 5 seconds,
 > you should get something like this:
 >
-> ![helloYouEmer](https://github.com/cl4cnam/funcSug/assets/40176886/d8e53f3f-1339-4591-8dd2-b2d24e924de9)
+> ![screenshotIndisc](https://github.com/cl4cnam/funcSug/assets/40176886/f0be2069-cec0-486e-87ce-4ce484ab5a15)
 
 #### If you answer within 5 seconds,
 > you should get something like this:
