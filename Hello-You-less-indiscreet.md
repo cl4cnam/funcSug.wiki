@@ -32,6 +32,10 @@ executes "block1" and "block2" in parallel (just logical parallelism).
 So, if the user has not answered and 5 seconds have passed, the message 'Oops, I have an emergency! Bye!' is displayed and the first branch is discontinued.<br>
 If the user answers within five seconds, the message 'Hello...' is displayed and the second branch is discontinued.
 
+A little diagram might be helpful:
+
+![diagram](https://github.com/cl4cnam/funcSug/assets/40176886/a6819eb1-ea33-4306-b2ba-5cb6f3e495f5)
+
 ## Test the program
 
 Do as in [Hello World](Hello-World) tutorial (Don't forget to change 'helloWorld' into 'helloYouEmer').
