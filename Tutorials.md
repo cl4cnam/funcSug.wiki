@@ -1,7 +1,7 @@
 Tutorials
 ============
 > [!IMPORTANT]
-> You'll be able to discover the advantages of FuncSug from the fourth tutorial onward.
+> You'll be able to discover the advantages of FuncSug from the fourth tutorial onward (and particularly from the seventh one).
 
 1. [[Hello World]]
 1. [[Hello You]]
