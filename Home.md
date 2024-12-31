@@ -2,7 +2,7 @@ FuncSug Documentation
 =================
 
 * [Why FuncSug](Why-FuncSug)
-* Tutorials
+* [[Tutorials]]
 	1. [[Hello World]]
 	1. [[Hello You]]
 	1. [[Guess the Number]]
