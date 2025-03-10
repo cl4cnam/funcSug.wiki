@@ -1,6 +1,9 @@
 ## Motivation
 Many people ask why GUI programming is so difficult. Some of common difficulties come from event-driven programming problems. That's why, with FuncSug, programmers do NOT have to follow the [event-driven programming paradigm](https://en.wikipedia.org/wiki/Event-driven_programming). For example, you no longer use `addEventListener` and so no longer have the corresponding problems.
 
+> [!NOTE]
+> The problems of event-driven programming are described, for example, in "FUCHS, Matthew. Escaping the event loop: An alternative control structure for multi-threaded GUIs. In : IFIP International Conference on Engineering for Human-Computer Interaction. Boston, MA : Springer US, 1995. p. 69-87."
+
 ## Explanation
 When we make a client web program, we code logical parallelism but this is not explicitated.
 Indeed, when we code `addEventListener` on several HTML elements, we give them a logically **simultaneous** ability to react to a DOM event (:warning: This is *not* an ability to react simultaneously).
